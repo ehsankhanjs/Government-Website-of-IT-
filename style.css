@@ -8,22 +8,22 @@
    -------------------------------------------------------------------------- */
 :root {
   /* Core Brand Palette */
-  --primary: #0B3D2E;        /* Deep forest green: nav bar, headings, footer */
-  --primary-dark: #062A20;   /* Darker forest green: top bar, dark banners, footer base */
+  --primary: #0B3D2E;        /* Deep emerald green: nav bar, headings, footer */
+  --primary-dark: #062A20;   /* Deeper forest green: top bar, dark banners, footer base */
   --accent: #F2B705;         /* Gold: CTA buttons, active tabs, badges, highlights */
-  --accent-hover: #DDA400;   /* Gold hover state */
-  --secondary: #14B8A6;      /* Teal: gradient partner, icons, dashed accents */
+  --accent-hover: #DDA400;   /* Warm gold hover state */
+  --secondary: #15803D;      /* Vibrant emerald green: accents, icons, borders */
 
   /* Neutral Surfaces & Text */
-  --bg-light: #F6F8F7;
+  --bg-light: #FBF7E9;
   --white: #FFFFFF;
   --text: #1F2933;
   --muted: #5B6B73;
-  --border-subtle: rgba(11, 61, 46, 0.12);
+  --border-subtle: rgba(11, 61, 46, 0.14);
 
   /* Gradients */
-  --hero-gradient: linear-gradient(135deg, #062A20 0%, #0B3D2E 58%, #0E4D3A 100%);
-  --heading-gradient: linear-gradient(90deg, #14B8A6, #F2B705);
+  --hero-gradient: linear-gradient(135deg, #062A20 0%, #0B3D2E 52%, #134E3A 76%, #6B5308 100%);
+  --heading-gradient: linear-gradient(90deg, #6EE7B7, #F2B705);
 
   /* Typography */
   --font-heading: "Poppins", system-ui, -apple-system, sans-serif;
@@ -34,7 +34,7 @@
   --radius-lg: 16px;
   --radius-pill: 9999px;
   --shadow-soft: 0 10px 28px rgba(6, 42, 32, 0.08);
-  --shadow-lift: 0 16px 36px rgba(6, 42, 32, 0.14);
+  --shadow-lift: 0 16px 36px rgba(6, 42, 32, 0.16);
 
   /* Motion */
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
@@ -60,7 +60,7 @@ body {
   margin: 0;
   font-family: var(--font-body);
   color: var(--text);
-  background-color: var(--white);
+  background: linear-gradient(180deg, #EFF7F2 0%, #FBF6E6 50%, #EDF6F0 100%);
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
@@ -161,7 +161,7 @@ button {
   display: inline-block;
   padding: 0.35rem 1rem;
   border-radius: var(--radius-pill);
-  background: rgba(20, 184, 166, 0.12);
+  background: rgba(21, 128, 61, 0.12);
   color: var(--primary);
   font-family: var(--font-heading);
   font-size: 0.8125rem;
@@ -183,6 +183,7 @@ button {
   background: var(--accent);
   border-color: var(--accent);
   color: var(--primary-dark);
+  box-shadow: 0 10px 24px rgba(242, 183, 5, 0.32);
   transform: translateY(-3px) scale(1.03);
 }
 
@@ -354,6 +355,7 @@ button {
 
 .search-circle-btn:hover {
   background: var(--accent);
+  border-color: var(--accent);
   color: var(--primary-dark);
   transform: scale(1.04);
 }
@@ -482,7 +484,7 @@ button {
 }
 
 .dropdown-menu a:hover {
-  background: rgba(20, 184, 166, 0.18);
+  background: rgba(21, 128, 61, 0.18);
   color: var(--accent);
 }
 
@@ -629,7 +631,7 @@ button {
 }
 
 .hero-cta-btn:hover {
-  background: rgba(242, 183, 5, 0.2);
+  background: rgba(242, 183, 5, 0.22);
   transform: translateY(-2px);
 }
 
@@ -657,7 +659,7 @@ button {
 .hero-secondary-link {
   color: var(--white);
   font-weight: 600;
-  border-bottom: 1px solid rgba(20, 184, 166, 0.65);
+  border-bottom: 1px solid rgba(21, 128, 61, 0.65);
   padding-bottom: 0.15rem;
   transition: color var(--transition-fast), border-color var(--transition-fast);
 }
@@ -671,7 +673,7 @@ button {
   margin-top: 1.25rem;
   padding: 1rem 1.2rem;
   background: rgba(6, 42, 32, 0.65);
-  border: 1px solid rgba(20, 184, 166, 0.35);
+  border: 1px solid rgba(21, 128, 61, 0.35);
   border-radius: var(--radius-md);
   color: rgba(255, 255, 255, 0.92);
   max-width: 52ch;
@@ -726,10 +728,10 @@ button {
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.08em;
-  background: linear-gradient(135deg, #0E4A7B 0%, #145D94 100%);
+  background: linear-gradient(135deg, #062A20 0%, #0B3D2E 100%);
   color: var(--white);
   box-shadow: 0 12px 26px rgba(0, 0, 0, 0.34);
-  border: 1px solid rgba(94, 234, 212, 0.32);
+  border: 1px solid rgba(242, 183, 5, 0.45);
   white-space: nowrap;
 }
 
@@ -737,8 +739,8 @@ button {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: #34D399;
-  box-shadow: 0 0 0 2px rgba(52, 211, 153, 0.28);
+  background: #F2B705;
+  box-shadow: 0 0 0 2px rgba(242, 183, 5, 0.28);
   flex-shrink: 0;
 }
 
@@ -757,13 +759,15 @@ button {
 .floating-pill--3 {
   bottom: 4%;
   right: 4%;
-  background: linear-gradient(135deg, #0F766E 0%, #14B8A6 100%);
-  border-color: rgba(167, 243, 208, 0.45);
+  background: linear-gradient(135deg, #8F6A04 0%, #D9A404 100%);
+  color: #062A20;
+  border-color: rgba(255, 255, 255, 0.5);
   animation: floatBadge 4.8s ease-in-out 1.2s infinite;
 }
 
 .floating-pill--3 .floating-pill__dot {
-  background: #4ADE80;
+  background: #062A20;
+  box-shadow: 0 0 0 2px rgba(6, 42, 32, 0.22);
 }
 
 @keyframes floatBadge {
@@ -1095,7 +1099,7 @@ button {
   height: 260px;
   top: -70px;
   left: -80px;
-  background: rgba(20, 184, 166, 0.08);
+  background: rgba(21, 128, 61, 0.08);
 }
 
 .decor-dots {
@@ -1227,6 +1231,18 @@ button {
   transition: transform 400ms var(--ease-out);
 }
 
+.service-card__img--lab {
+  object-position: center 72%;
+}
+
+.service-card__img--city {
+  object-position: center 62%;
+}
+
+.service-card__img--gov {
+  object-position: center 44%;
+}
+
 .service-card:hover .service-card__media img {
   transform: scale(1.04);
 }
@@ -1284,7 +1300,7 @@ button {
   background-color: var(--accent);
   border-color: var(--accent);
   color: var(--primary-dark);
-  box-shadow: 0 6px 16px rgba(242, 183, 5, 0.28);
+  box-shadow: 0 6px 16px rgba(242, 183, 5, 0.3);
   transform: translateY(-2px);
 }
 
@@ -1312,7 +1328,7 @@ button {
   left: 0;
   right: 0;
   height: 3px;
-  background: linear-gradient(90deg, var(--secondary), var(--accent));
+  background: linear-gradient(90deg, var(--primary), var(--accent));
   transform: scaleX(0);
   transform-origin: left center;
   transition: transform 320ms var(--ease-out);
@@ -1321,7 +1337,7 @@ button {
 .wing-card:hover {
   transform: translateY(-6px);
   box-shadow: var(--shadow-lift);
-  border-color: rgba(20, 184, 166, 0.4);
+  border-color: rgba(21, 128, 61, 0.4);
 }
 
 .wing-card:hover::before {
@@ -1369,7 +1385,7 @@ button {
    -------------------------------------------------------------------------- */
 .dark-video-banner {
   position: relative;
-  background: linear-gradient(120deg, var(--primary-dark) 0%, var(--primary) 100%);
+  background: linear-gradient(125deg, #062A20 0%, #0B3D2E 58%, #594406 100%);
   color: var(--white);
   padding-block: 4.5rem;
   overflow: hidden;
@@ -1457,7 +1473,7 @@ button {
   position: absolute;
   inset: -12px;
   border-radius: 50%;
-  border: 2px dashed rgba(242, 183, 5, 0.6);
+  border: 2px dashed rgba(242, 183, 5, 0.65);
   animation: spinSlow 14s linear infinite;
 }
 
@@ -1546,7 +1562,7 @@ button {
 }
 
 .schemes-animated-title {
-  background: linear-gradient(90deg, var(--primary) 0%, #16A34A 35%, var(--secondary) 65%, var(--primary) 100%);
+  background: linear-gradient(90deg, var(--primary) 0%, #15803D 38%, #B48204 68%, var(--primary) 100%);
   background-size: 220% auto;
   -webkit-background-clip: text;
   background-clip: text;
@@ -1663,7 +1679,7 @@ button {
 
 /* Full-width Primary Stats Bar */
 .stats-bar {
-  background: var(--primary);
+  background: linear-gradient(95deg, #062A20 0%, #0B3D2E 62%, #4B3905 100%);
   color: var(--white);
   padding-block: 3.5rem;
 }
@@ -1687,7 +1703,7 @@ button {
   height: 60px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(242, 183, 5, 0.45);
+  border: 1px solid rgba(242, 183, 5, 0.5);
   color: var(--accent);
   display: inline-flex;
   align-items: center;
@@ -1743,7 +1759,7 @@ button {
   width: 60px;
   height: 60px;
   border-radius: 50%;
-  background: rgba(20, 184, 166, 0.14);
+  background: rgba(21, 128, 61, 0.14);
   color: var(--primary);
   display: inline-flex;
   align-items: center;
@@ -1766,7 +1782,7 @@ button {
   position: absolute;
   inset: -4px;
   border-radius: 50%;
-  border: 2px solid rgba(20, 184, 166, 0.45);
+  border: 2px solid rgba(21, 128, 61, 0.45);
   opacity: 0;
   pointer-events: none;
   animation: contactRingPulse 2.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
@@ -1928,19 +1944,20 @@ button {
 .job-apply-btn {
   padding: 0.55rem 1.15rem;
   border-radius: var(--radius-pill);
-  border: none;
+  border: 1.5px solid var(--primary);
   background: var(--primary);
   color: var(--white);
   font-family: var(--font-heading);
   font-size: 0.85rem;
   font-weight: 600;
   white-space: nowrap;
-  transition: background-color var(--transition-fast), color var(--transition-fast);
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
 }
 
 .job-apply-btn:hover {
   background: var(--accent);
   color: var(--primary-dark);
+  border-color: var(--accent);
 }
 
 /* --------------------------------------------------------------------------
@@ -1948,7 +1965,7 @@ button {
    -------------------------------------------------------------------------- */
 .site-footer {
   position: relative;
-  background-color: var(--primary-dark);
+  background: linear-gradient(160deg, #062A20 0%, #0B3D2E 66%, #3E3004 100%);
   color: rgba(255, 255, 255, 0.88);
   margin-top: 3rem;
   padding-top: 2.5rem;
@@ -1981,7 +1998,7 @@ button {
 .footer-bg-grid {
   position: absolute;
   inset: -40px;
-  background-image: radial-gradient(rgba(20, 184, 166, 0.16) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(242, 183, 5, 0.18) 1px, transparent 1px);
   background-size: 28px 28px;
   opacity: 0.5;
   animation: footerGridDrift 22s linear infinite;
@@ -2000,7 +2017,7 @@ button {
   height: 360px;
   left: -80px;
   top: -40px;
-  background: radial-gradient(circle, rgba(20, 184, 166, 0.42), transparent 70%);
+  background: radial-gradient(circle, rgba(20, 184, 166, 0.36), transparent 70%);
   animation: footerOrbFloatOne 14s ease-in-out infinite;
 }
 
@@ -2009,7 +2026,7 @@ button {
   height: 320px;
   right: -60px;
   bottom: 20px;
-  background: radial-gradient(circle, rgba(242, 183, 5, 0.24), transparent 70%);
+  background: radial-gradient(circle, rgba(242, 183, 5, 0.32), transparent 70%);
   animation: footerOrbFloatTwo 17s ease-in-out infinite;
 }
 
@@ -2063,7 +2080,7 @@ button {
 
 .footer-col:hover {
   background: rgba(20, 184, 166, 0.08);
-  border-color: rgba(242, 183, 5, 0.35);
+  border-color: rgba(242, 183, 5, 0.4);
   transform: translateY(-3px);
 }
 
@@ -2101,7 +2118,7 @@ button {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(20, 184, 166, 0.28), rgba(242, 183, 5, 0.18));
+  background: linear-gradient(90deg, rgba(20, 184, 166, 0.28), rgba(242, 183, 5, 0.22));
   border-radius: inherit;
   transform: scaleX(0);
   transform-origin: left center;
@@ -2292,7 +2309,7 @@ button {
 }
 
 .search-results a:hover {
-  background: rgba(20, 184, 166, 0.12);
+  background: rgba(21, 128, 61, 0.12);
 }
 
 .search-results strong {
@@ -2432,7 +2449,7 @@ button {
 .modal-feedback {
   padding: 1rem;
   border-radius: 10px;
-  background: rgba(20, 184, 166, 0.14);
+  background: rgba(21, 128, 61, 0.14);
   color: var(--primary);
   font-weight: 600;
 }
